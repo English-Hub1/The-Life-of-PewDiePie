@@ -1,0 +1,27 @@
+CHAPTER 33: TINKERING WITH TECH — KEYBOARDS, LINUX, AND HARDWARE CURIOSITY
+
+33.1 Inheriting the Curious Tinkerer's Spark
+Remember where Felix Kjellberg's story began back in Chapter 1: raised in Gothenburg by Lotta Kjellberg, an award-winning Chief Information Officer in retail technology, and Ulf Kjellberg, a seasoned corporate leader, inside a household where personal computers felt as natural as kitchen appliances. Though young Felix fled corporate management textbooks at Chalmers University because he craved artistic freedom over spreadsheets, he never lost his underlying fascination with how machines actually work when you pop off the casing.
+
+For more than a decade, intense upload deadlines forced Felix to treat technology strictly as a utility—buying fast reliable pre-built editing rigs, sturdy microphones, and clean cameras simply so nothing crashed at two in the morning while rendering *LWIAY*. Yet the moment semi-retirement and serene Tokyo life restored unhurried afternoons, that dormant Gothenburg tinkerer woke right back up.
+
+33.2 The Custom Mechanical Keyboard Rabbit Hole
+One of the first hardware obsessions to captivate Felix during his calmer post-2020 era was the deeply tactile, nerdy world of **custom mechanical keyboards**. For casual observers, a keyboard is a plastic slab that comes free in a desktop box. For enthusiasts, a custom keyboard is an intimate musical and sculptural instrument—every keystroke shaped by anodized aluminum chassis weights, polycarbonate switch plates, carefully lubed linear or tactile switches, acoustic foam dampening, and sculpted artisan keycaps.
+
+Felix dove joyfully into the hobby on camera—filming peaceful, weirdly hypnotic build videos where he took apart switches one by one with tiny brushes, tested subtle sound profiles ("thock" versus "clack"), soldered custom layouts, and even collaborated on bespoke PewDiePie-themed keyboard releases with crisp red-and-black wave keycaps. Watching the man who once screamed at *Happy Wheels* spend twenty happy minutes debating switch spring weights radiated pure, wholesome nerd bliss.
+
+33.3 Discovering Linux, Open Source, and Digital Sovereignty
+Even more delightfully surprising to software engineers and tech enthusiasts worldwide was Felix's candid 2024–2025 pivot toward **Linux, open-source customization, and reclaiming control over his own digital tools**.
+
+Frustrated—like millions of thoughtful computer users—by increasingly bloated commercial operating systems packed with unwanted telemetry, forced cloud accounts, intrusive pop-ups, and AI-cluttered menus, Felix decided he was done renting comfort from giant software monopolies. Rolling up his sleeves in Tokyo, he installed Linux distributions (experimenting cleanly with Arch/Hyprland-style tiling window managers and sleek minimalist desktop environments), configured custom keyboard shortcuts, learned terminal workflows, de-Googled personal devices, and hosted local open-source tools out of pure intellectual curiosity.
+
+When Felix uploaded videos chronicling his journey abandoning bloated mainstream defaults for lean, customized Linux setups—speaking accurately and enthusiastically about window tiling, dotfiles, local privacy, and the sheer joy of owning a fast, quiet computer that obeys only its user—the global developer and open-source community erupted with delight. Software engineers who had secretly watched PewDiePie since college praised him for introducing millions of younger viewers to open-source autonomy without sounding elitist or intimidating.
+
+33.4 Why Playful Curiosity Keeps Minds Young
+Look closely at the thread connecting Felix's custom PCs, mechanical keyboards, Linux dotfiles, woodworking shelves, and daily sketchbooks in Japan: **every single one is an act of active creation rather than passive consumption.**
+
+In modern adulthood, it is shockingly easy to finish a successful career and sink slowly into passive comfort—scrolling feeds, watching streaming shows, buying finished luxury gadgets off shelves without ever asking how anything is built. Felix Kjellberg resisted that stagnation fiercely. Even after reaching the absolute pinnacle of digital media, he kept behaving like an eager student—opening terminal windows, picking up pull saws, studying figure-drawing anatomy, and asking cheerfully, *"How does this thing actually work if I build it myself?"*
+
+That restless, joyful curiosity is the true fountain of youth behind PewDiePie's enduring appeal. Viewers never tuned in merely because Felix was famous; they tuned in because Felix was genuinely *interested* in the world—and curiosity, unlike viral fame, never goes stale.
+
+[End of Chapter 33]

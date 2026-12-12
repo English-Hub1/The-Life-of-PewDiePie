@@ -1,0 +1,6 @@
+{
+  "name": "The Life of PewDiePie — Expanded Edition",
+  "description": "Expanded 50,000+ word biography of Felix Arvid Ulf Kjellberg (PewDiePie) by Walusimbi Leon, with audiobook parts, covers, YouTube metadata, and Kokoro TTS workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
